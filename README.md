@@ -74,4 +74,3 @@ Contributions are welcome! If you'd like to improve NetScan, feel free to fork t
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
-*Built with ❤️ using Flutter*
